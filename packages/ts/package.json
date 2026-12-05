@@ -1,6 +1,6 @@
 {
   "name": "@hellomouse/eslint-config-typescript",
-  "version": "2.0.1-flat.6",
+  "version": "2.0.1-flat.7",
   "description": "ESLint config for Hellomouse, based off of Google's config",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -25,14 +25,14 @@
   },
   "homepage": "https://github.com/hellomouse/eslint-config#readme",
   "peerDependencies": {
-    "eslint": ">=8.57.0"
+    "eslint": ">=10"
   },
   "dependencies": {
-    "@eslint/js": "^8.57",
-    "@hellomouse/eslint-config-google": "0.15.0-flat.3",
-    "@stylistic/eslint-plugin": ">= 1.1.0 < 4",
-    "eslint-plugin-jsdoc": ">=48.2.3",
-    "typescript-eslint": "^8.0.0"
+    "@eslint/js": "^10.0.1",
+    "@hellomouse/eslint-config-google": "../google",
+    "@stylistic/eslint-plugin": ">= 1.1.0 < 7",
+    "eslint-plugin-jsdoc": ">=65",
+    "typescript-eslint": "^8.74.0"
   },
   "exports": {
     "import": "./index.mjs",

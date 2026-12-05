@@ -1,6 +1,6 @@
 {
   "name": "@hellomouse/eslint-config-google",
-  "version": "0.15.0-flat.3",
+  "version": "0.15.0-flat.4",
   "description": "ESLint shareable config for the Google style",
   "license": "Apache-2.0",
   "repository": {
@@ -37,15 +37,15 @@
     "hint"
   ],
   "devDependencies": {
-    "eslint": "^8.57.0"
+    "eslint": "^10"
   },
   "dependencies": {
-    "@stylistic/eslint-plugin": ">= 1.8.1 < 4",
-    "eslint-plugin-import": "^2.31.0",
-    "eslint-plugin-jsdoc": "^48.0.4"
+    "@stylistic/eslint-plugin": ">= 1.8.1 < 7",
+    "eslint-plugin-import-x": "^4.19.0",
+    "eslint-plugin-jsdoc": "^65.7.2"
   },
   "peerDependencies": {
-    "eslint": ">=8.57.0"
+    "eslint": ">=10"
   },
   "exports": {
     "import": "./index.mjs",

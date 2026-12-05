@@ -17,7 +17,7 @@
 // The intent of this file is to stay true as much as possible to the Google styleguide while upgrading to the latest standards and best practices for ESLint
 const jsdoc = require('eslint-plugin-jsdoc');
 const stylistic = require('@stylistic/eslint-plugin');
-const importPlugin = require('eslint-plugin-import');
+const importPlugin = require('eslint-plugin-import-x');
 
 /** @type {import("eslint").Linter.FlatConfig} */
 module.exports = {

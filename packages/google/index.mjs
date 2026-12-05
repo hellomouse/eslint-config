@@ -17,7 +17,7 @@
 // The intent of this file is to stay true as much as possible to the Google styleguide while upgrading to the latest standards and best practices for ESLint
 import jsdoc from 'eslint-plugin-jsdoc';
 import stylistic from '@stylistic/eslint-plugin';
-import importPlugin from 'eslint-plugin-import';
+import importPlugin from 'eslint-plugin-import-x';
 
 /** @type {import("eslint").Linter.FlatConfig} */
 export default {
