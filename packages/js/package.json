@@ -1,6 +1,6 @@
 {
   "name": "@hellomouse/eslint-config",
-  "version": "2.0.1-flat.6",
+  "version": "2.0.1-flat.7",
   "description": "Official ESLint config for Hellomouse, based off of Google's config",
   "repository": {
     "type": "git",
@@ -31,7 +31,7 @@
     "@stylistic/eslint-plugin": ">= 1.1.0 < 7",
     "@eslint/js": "^10.0.1",
     "eslint-plugin-jsdoc": ">=65.7.2",
-    "@hellomouse/eslint-config-google": "0.15.0-flat.4"
+    "@hellomouse/eslint-config-google": "0.15.0-flat.5"
   },
   "peerDependencies": {
     "eslint": ">=10"
